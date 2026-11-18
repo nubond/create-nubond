@@ -97,9 +97,9 @@
                 <hr class="mt-3 mb-2"/>
                 
                 <!--route expression execution context integration-->
-                <h4 class="mt-3 mb-2">Router class</h4>
+                <h4 class="mt-3 mb-2">IRouter interface</h4>
                 <code class="ps-1">
-                    class Router {<br/>
+                    interface IRouter {<br/>
                         &nbsp;&nbsp;<span class="pico-color-green-700">//properties</span><br/>
                         &nbsp;&nbsp;<span class="pico-color-green-700">//is router configured</span><br/>
                         &nbsp;&nbsp;<strong>isConfigured</strong>: boolean;<br/>
@@ -112,7 +112,7 @@
                         <br/>
                         &nbsp;&nbsp;<span class="pico-color-green-700">//methods</span><br/>
                         &nbsp;&nbsp;<span class="pico-color-green-700">//go to specific state</span><br/>
-                        &nbsp;&nbsp;<strong>go(state?: {[key: string]: string | number | null | undefined} | string, partialState = true, removeHistory = false)</strong>: void;<br/>
+                        &nbsp;&nbsp;<strong>go(state?: {[key: string]: string | number | null | undefined} | string, partialState?: boolean, removeHistory?: boolean)</strong>: void;<br/>
                         &nbsp;&nbsp;<span class="pico-color-green-700">//go to previous state</span><br/>
                         &nbsp;&nbsp;<strong>goBack()</strong>: void;<br/>
                         &nbsp;&nbsp;<span class="pico-color-green-700">//go to a specific state in history by index offset</span><br/>

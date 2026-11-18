@@ -113,7 +113,7 @@ Build:
 
 ## Notes for editing
 
-- TypeScript options required by nuBond: `experimentalDecorators` + `emitDecoratorMetadata` (already set in `tsconfig.json`). `module` is `commonjs`, `target` `ESNext`, `strict` on.
+- TypeScript options required by nuBond: `experimentalDecorators` + `emitDecoratorMetadata` (already set in `tsconfig.json`). `module` is `ESNext`, `target` `ESNext`, `strict` on.
 - `parcel.d.ts` types `*.html` / `*.scss` imports as `string` so `import html from './foo.html'` works. Files named `index.*` or `app.*` are intentionally typed `undefined` for the listed extensions — those are reserved for Parcel entry points.
 - To turn on the experimental W3C-compliant attribute syntax (`data-nb-*` with `--` separators), pass `complyWithW3C: true` in the `@AppRoot` config object in `src/index.ts`.
 - To switch the application into pessimistic change detection, pass `pessimisticChangeDetectionStrategy: true` in the same config object.

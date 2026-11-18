@@ -4,11 +4,7 @@ import { Container, ChangeDetector } from 'nubond';
 
 import { BaseTabContainer } from '../base-tab-container'; 
 
-import { Out } from './basic/out';
-
-@Container(html, 
-Out
-)
+@Container(html)
 export class ExecutionExpressions extends BaseTabContainer {
     public value: string | undefined;
     public transformer: { date: Date, format: 'ISOString' | 'DateString' } | undefined;
