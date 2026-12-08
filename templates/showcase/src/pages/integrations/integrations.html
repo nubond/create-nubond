@@ -103,6 +103,22 @@
                 </code>
                 Interpolated value: {{this.interpolated}}
             </div>
+            <div class="col">
+                <h4 class="mt-1">
+                    <span class="pico-color-green-500">Validations</span> | HTML template validations
+                </h4>
+                <h5 class="mt-0 mb-2">HTML template validation using @nubond/parcel-validator-template package</h5>
+                Enables compile time HTML template validations
+                <code class="ps-1">
+                    @nubond/parcel-validator-template: No @Container named 'UnknownContainer'is registered in this project — the runtime logs "Container with name 
+                    'UnknownContainer' not found." and renders the fallback view. If a library registers it, ignore this.<br/><br/>
+
+                    templates\showcase\src\pages\containers\containers.html:90:64<br/><br/>
+          &nbsp;&nbsp;89 |  &lt;/code&gt;<br/>
+                    > 90 |  &lt;div class="border border-secondary" nb-container="@UnknownContainer"&gt;<br/>
+                    >    |                                                        ^^^^^^^^^^^^^^^^^
+                </code>
+            </div>
         </div>
     </div>
 </article>

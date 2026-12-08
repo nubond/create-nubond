@@ -58,6 +58,7 @@ Every template comes with:
 - Parcel dev server and production build (`npm start` / `npm run build`).
 - TypeScript with decorators enabled for `@Container`, `@Component`, `@Aspect`, `@Transformer`, `@Injectable`, `@Detector`, `@Eventer`.
 - [`@nubond/posthtml-value-interpolation`](https://github.com/nubond/posthtml-value-interpolation) so you can use `{{ expression }}` directly inside HTML templates.
+- [`@nubond/parcel-validator-template`](https://github.com/nubond/parcel-validator-template), which checks every template against its class while Parcel builds: a broken template fails `npm run build` and replaces the app in the dev server with Parcel's error page.
 - Entity generators wired as npm scripts:
 
   | Script | Alias | Generates |

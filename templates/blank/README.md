@@ -28,6 +28,7 @@ The dev server is served by Parcel from `src/index.html`. The `prestart`/`prebui
 | Styles | SCSS via `@parcel/transformer-sass` |
 | HTML imports | `@parcel/transformer-inline-string` — lets `import html from './x.html'` work |
 | Interpolation | `posthtml` + `@nubond/posthtml-value-interpolation` for `{{ … }}` expressions in templates |
+| Template checks | `@nubond/parcel-validator-template` (`validators` in `.parcelrc`) — a broken template (an expression that does not compile, a malformed binding) fails the build; a member missing on the class is a warning |
 | Static assets | `parcel-reporter-static-files-copy` copies `assets/favicon.ico` into `dist/` |
 
 ---

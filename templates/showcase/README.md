@@ -108,6 +108,7 @@ Build:
 
 - **parcel** with `@parcel/transformer-typescript-tsc`, `@parcel/transformer-sass`, `@parcel/transformer-inline-string`
 - **posthtml** + **@nubond/posthtml-value-interpolation** — enables `{{ expression }}` interpolation inside templates
+- **@nubond/parcel-validator-template** — enables compile time HTML template validations
 
 ---
 

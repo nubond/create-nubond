@@ -2,8 +2,9 @@ import { AppRoot, $AdoptedStyle } from 'nubond';
 
 import sharedComponentsStyle from './styles/shared/components.scss';
 
-import { FluentDesignSystem, ButtonDefinition, TextInputDefinition, BadgeDefinition, MenuButtonDefinition, MenuItemDefinition,
-         MenuListDefinition, MenuDefinition, ToggleButtonDefinition, TablistDefinition, TabDefinition, SwitchDefinition } from '@fluentui/web-components';
+import { Button, ButtonDefinition, TextInput, TextInputDefinition, Badge, BadgeDefinition,
+         MenuButton, MenuButtonDefinition, MenuItem, MenuItemDefinition, MenuList, MenuListDefinition, Menu, MenuDefinition,
+         ToggleButton, ToggleButtonDefinition, Tablist, TablistDefinition, Tab, TabDefinition, Switch, SwitchDefinition } from '@fluentui/web-components';
 import { webDarkTheme, webLightTheme, Theme } from '@fluentui/tokens';
 
 import { FluentIcon } from '@shared/components/fluent-icon/fluent-icon';
@@ -31,17 +32,17 @@ export class App {
 }`);
 
         //register fluent components | https://storybooks.fluentui.dev/web-components/?path=/docs/concepts-introduction--docs
-        ButtonDefinition.define(FluentDesignSystem.registry);
-        TextInputDefinition.define(FluentDesignSystem.registry);
-        BadgeDefinition.define(FluentDesignSystem.registry);
-        MenuButtonDefinition.define(FluentDesignSystem.registry);
-        MenuItemDefinition.define(FluentDesignSystem.registry);
-        MenuListDefinition.define(FluentDesignSystem.registry);
-        MenuDefinition.define(FluentDesignSystem.registry);
-        ToggleButtonDefinition.define(FluentDesignSystem.registry);
-        TablistDefinition.define(FluentDesignSystem.registry);
-        TabDefinition.define(FluentDesignSystem.registry);
-        SwitchDefinition.define(FluentDesignSystem.registry);
+        Button.define(ButtonDefinition);
+        TextInput.define(TextInputDefinition);
+        Badge.define(BadgeDefinition);
+        MenuButton.define(MenuButtonDefinition);
+        MenuItem.define(MenuItemDefinition);
+        MenuList.define(MenuListDefinition);
+        Menu.define(MenuDefinition);
+        ToggleButton.define(ToggleButtonDefinition);
+        Tablist.define(TablistDefinition);
+        Tab.define(TabDefinition);
+        Switch.define(SwitchDefinition);
     }
 
     private getStyleVars(theme: Theme & {[key: string]: number | string}): string {

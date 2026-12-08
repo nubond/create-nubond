@@ -38,6 +38,7 @@ npm run build      # production build into ./dist
 | Styles | SCSS via `@parcel/transformer-sass` |
 | HTML / styles as strings | `@parcel/transformer-inline-string` — enables `import html from './x.html'` and `import css from './x.scss'` |
 | Interpolation | `posthtml` + `@nubond/posthtml-value-interpolation` (configured via `.posthtmlrc`) for `{{ … }}` expressions in templates |
+| Template checks | `@nubond/parcel-validator-template` (`validators` in `.parcelrc`) — a broken template (an expression that does not compile, a malformed binding) fails the build; a member missing on the class is a warning |
 | Minifier | Terser, with `keep_classnames: true` (see `.terserrc`) so nuBond's decorator-driven class registration survives production builds |
 | Static assets | `parcel-reporter-static-files-copy` copies `assets/favicon.ico` into `dist/` |
 
