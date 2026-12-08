@@ -38,6 +38,7 @@
     "posthtml": "^0.16.7"
   },
   "dependencies": {
+    "@nubond/language-core": "^1.0.3",
     "nubond": "^1.0.23"
   }
 }
