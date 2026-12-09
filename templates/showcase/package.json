@@ -1,9 +1,6 @@
 {
   "name": "@nubond/showcase-app",
   "source": "./src/index.html",
-  "nubond": {
-    "languageService": true
-  },
   "scripts": {
     "prestart": "node package-cli.js --root-cwd remove-directory dist",
     "start": "parcel",
@@ -21,7 +18,7 @@
     "ainj": "node package-cli.js --init-cwd add-injectable"
   },
   "devDependencies": {
-    "@nubond/parcel-validator-template": "^1.0.4",
+    "@nubond/parcel-validator-template": "^1.0.7",
     "@nubond/posthtml-value-interpolation": "^1.0.5",
     "@parcel/transformer-inline-string": "^2.16.4",
     "@parcel/transformer-sass": "^2.16.4",
